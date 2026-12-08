@@ -240,6 +240,17 @@ strong { font-weight: 600; }
   letter-spacing: -0.01em;
 }
 
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-bottom: 36px;
+}
+.section-head .section-title { margin-bottom: 0; }
+.section-link { font-weight: 500; font-size: 0.95rem; }
+
 .subsection-title {
   font-family: var(--font-serif);
   font-size: 1.4rem;
